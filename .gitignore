@@ -1,0 +1,4 @@
+# Publicar apenas a página estática no repositório do GitHub Pages.
+/*
+!/index.html
+!/.gitignore
